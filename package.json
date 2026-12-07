@@ -1,0 +1,14 @@
+{
+  "name": "coco-bot",
+  "version": "2.0.0",
+  "description": "沢渡ココ — 同接人數看板（千里眼：看得見正在看她的人）",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
